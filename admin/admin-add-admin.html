@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="admin.html">
+            <img src="../image/tripnexalogo.png" alt="TripNexa Logo" id="logo">
+        </a>
+
+        <div class="slider">
+            <div class="slider-items">
+                <a href="#">Home</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="admin_income.html">Income</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="admin-users.html">Users</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="admin-busoperator.html">Bus Operator</a>
+            </div>
+
+            <div class="slider-item-dropdown">
+                More
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="admin-bus-details.html">Bus Details</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="admin-bookings-details.html">Booking Details</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="#">Add Admin</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="admin-about.html">About</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-item-dropdown">
+                Profile
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="admin-editprofile.html">Edit Profile</a>
+                    </div>
+                    <div class="sdi-option-logout">
+                        <a href="../index.html">Logout</a>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+
+
+
+    <!----------------------------------------Body----------------------------------->
+
+    <div class="add-admin-body-contents">
+        <form id="add-admin-form">
+            <div id="add-admin-form-sec">
+                <div id="add-admin-title">Add Admin</div>
+
+                <div id="add-admin-input-area">
+                    <div>
+                        <input type="text" placeholder="First Name" id="addAdmin_FirstName" class="admin-textbox">
+                        <p id="addAdmin_FN_Error" class="errorMsg"></p>
+                    </div>
+                    <div>
+                        <input type="text" placeholder="Last Name" id="addAdmin_LastName" class="admin-textbox">
+                        <p id="addAdmin_LN_Error" class="errorMsg"></p>
+                    </div>
+                    <div>
+                        <input type="email" placeholder="Email" id="addAdmin_Email" class="admin-textbox">
+                        <p id="addAdmin_Email_Error" class="errorMsg"></p>
+                    </div>
+                    <div>
+                        <input type="text" placeholder="Mobile No." id="addAdmin_Mobile" class="admin-textbox">
+                        <p id="addAdmin_Mobile_Error" class="errorMsg"></p>
+                    </div>
+                    <div>
+                        <input type="password" placeholder="Password" id="addAdmin_Password" class="admin-textbox">
+                        <p id="addAdmin_Pass_Error" class="errorMsg"></p>
+                    </div>
+                    <div>
+                        <input type="password" placeholder="Confirm Password" id="addAdmin_ConfirmPass" class="admin-textbox">
+                        <p id="addAdmin_ConfirmPass_Error" class="errorMsg"></p>
+                    </div>
+                    <div>
+                        <select class="admin-textbox" id="addAdmin_Gender">
+                            <option value="" disabled selected hidden>Gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                        <p id="addAdmin_Gender_Error" class="errorMsg"></p>
+                    </div>
+                    <div>
+                        <lable>Date of Birth</lable>
+                    </div>
+                    <div>
+                        <input type="date" class="admin-textbox" id="addAdmin_DOB">
+                        <p id="addAdmin_DOB_Error" class="errorMsg"></p>
+                    </div>
+                    <div>
+                        <input type="submit" value="Add Admin" id="addAdmin_SubmitBtn">
+                    </div>
+                    
+                </div>
+            </div>
+        </form>
+    </div>
+
+
+
+
+
+    <!------------------------Footer Section------------------------>
+    
+    <div class="footer">
+        <img src="../image/tripnexlaogo2.png" alt="TripNexa Logo" width="140px"><br><br>
+
+        Your Journey, Our Responsibility.
+
+        <div class="footer-contents">
+            <div class="footer-contact-info">
+                <div>
+                    <p class="text-bold">Customer Support:</p>
+                    <p>Email: tripnextasupport@gmail.com</p>
+                    <p>Mobile No: 1888</p>
+                </div>
+            </div>
+            <div class="footer-socials">
+                <div>
+                    <p class="text-bold">Social Media:</p>
+                    <p><a href="#">Facebook Page</a></p>
+                    <p><a href="#">Facebook Group</a></p>
+                    <p><a href="#">Instragram</a></p>
+                </div>
+
+            </div>
+        </div>
+        © 2026 TripNexa. All Rights Reserved.
+    </div>
+
+
+    <script src="add-admin.js"></script>
+</body>
+
+</html>
