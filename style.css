@@ -1,0 +1,1548 @@
+
+
+/* PART 1 : COMMON */
+  
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e5e7e7;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+
+/*-----------------<<< Navbar >>>-----------------*/
+
+.navbar {
+    background-color: rgb(252, 252, 252);
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0px 8px 10px -10px rgb(98, 98, 98);
+    position: sticky;
+    top: 0%;
+    z-index: 1000;
+}
+
+#logo {
+    width: 180px;
+    padding: 10px;
+    padding-left: 20px;
+}
+
+#logo:hover {
+    cursor: pointer;
+}
+
+.slider {
+    font-size: 20px;
+    list-style-type: none;
+    height: 60px;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.slider-items {
+    display: flex;
+    height: 60px;
+    align-items: center;
+    padding: 0px 20px;
+}
+
+.slider-items a {
+    text-decoration: none;
+    color: black;
+}
+
+.slider-items:hover {
+    background-color: rgb(106, 186, 197);
+}
+
+.slider-items:hover a {
+    color: white;
+}
+
+.slider-item-dropdown {
+    display: flex;
+    height: 60px;
+    text-align: center;
+    align-items: center;
+    padding: 0px 20px;
+    position: relative;
+}
+
+.si-dropdown-items {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0%;
+    z-index: 1001;
+    background-color: rgb(199, 252, 221);
+    min-width: 120px;
+}
+
+.sdi-option a {
+    text-decoration: none;
+    color: black;
+    padding: 15px 5px;
+    display: block;
+}
+
+.slider-item-dropdown:hover {
+    background-color: rgb(106, 186, 197);
+    color: white;
+}
+
+.slider-item-dropdown:hover .si-dropdown-items {
+    display: block;
+    box-shadow: 8px 8px 10px -10px rgb(98, 98, 98);
+}
+
+.sdi-option:hover {
+    background-color: rgb(48, 112, 89);
+}
+
+.sdi-option:hover a {
+    color: white;
+}
+
+.sdi-option-logout a {
+    text-decoration: none;
+    color: black;
+    padding: 15px 5px;
+    display: block;
+}
+
+.sdi-option-logout:hover {
+    background-color: rgb(177, 92, 92);
+}
+
+.sdi-option-logout:hover a {
+    color: white;
+}
+
+.slider-profile{
+    display:flex;
+    align-items: center;
+}
+
+
+/*-----------------<<< Page body / title / data boxes >>>-----------------*/
+
+.body-contents {
+    padding: 20px 15px;
+    /* min-height: 500px; */
+}
+
+.title-section .page-name {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.title-section .text {
+    font-size: 18px;
+    padding: 3px 0px;
+}
+
+.data-box-section {
+    display: flex;
+    align-items: center;
+    padding: 20px 0px;
+    justify-content: space-between;
+}
+
+.data-box {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 8px 8px 10px -10px rgb(110, 110, 110);
+    min-width: 230px;
+}
+
+.data-box-title {
+    font-size: 18px;
+}
+
+.data-box-data {
+    font-weight: bold;
+    font-size: 30px;
+    padding: 5px 0px;
+    display: flex;
+    justify-content: space-between;
+}
+/*bop databox link css*/
+.data-box-link {
+    color: rgb(28, 122, 169);
+    font-size: 18px;
+}
+
+.data-box-link:hover {
+    color: rgb(43, 166, 227);
+}
+/*end here bop dblink*/
+
+/*-----------------<<< Table section >>>-----------------*/
+
+.data-table-section {
+    padding: 15px 0px;
+}
+
+.data-table-section2 {
+    width: 100%;
+    padding: 15px 0px;
+    box-shadow: 8px 8px 10px -10px rgb(110, 110, 110);
+    border-radius: 10px;
+    background-color: white;
+}
+
+.data-table-section3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.data-table-title {
+    font-weight: bold;
+    font-size: 22px;
+    padding: 8px 15px;
+}
+
+.data-table-others {
+    padding: 8px 15px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.table-container {
+    height: 500px;
+    overflow-x: auto;
+    overflow-y: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table tr {
+    border-bottom: 1px solid rgb(143, 139, 139);
+}
+
+.table tr:last-child {
+    border-bottom: none;
+}
+
+.table tr td {
+    padding: 10px 15px;
+    font-size: 18px;
+}
+
+.table-headers {
+    background-color: rgb(198, 227, 217);
+    font-weight: bold;
+    position: sticky;
+    top: 0%;
+}
+
+.table-total {
+    background-color: rgb(198, 226, 227);
+    font-weight: bold;
+}
+
+
+/*-----------------<<< Footer >>>-----------------*/
+
+.footer {
+    background-color: rgb(36, 35, 35);
+    width: 100%;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin: none;
+}
+
+.footer-contents {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.footer-contact-info {
+    text-align: left;
+}
+
+.footer-socials {
+    text-align: left;
+}
+
+.footer-socials p a {
+    text-decoration: none;
+    color: white;
+}
+
+.footer-socials p a:hover {
+    color: rgb(133, 197, 236);
+}
+
+
+/*-----------------[ text color changing classes ]-----------------*/
+
+.text-color-green {
+    color: rgb(28, 169, 80) !important;
+}
+
+.text-color-blue {
+    color: rgb(28, 122, 169) !important;
+}
+
+.text-color-red {
+    color: rgb(188, 83, 79) !important;
+}
+
+.text-bold {
+    font-weight: bold;
+}
+
+
+/* 
+   PART 2 : BUS OPERATOR   (all classes / ids start with  bo_ ) */
+   
+
+.bo_hidden {
+    display: none !important;
+}
+
+.bo_wrap {
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: stretch;
+}
+
+/* the 7 service cards stay in one line */
+.bo_one_line {
+    gap: 12px;
+    align-items: stretch;
+}
+
+.bo_action_box {
+    flex: 1;
+    min-width: 0;
+    padding: 15px 12px;
+}
+
+.bo_box_text {
+    font-size: 16px;
+    color: #555;
+    padding: 6px 0px 10px 0px;
+}
+
+.bo_note {
+    font-size: 16px;
+    color: #555;
+}
+
+
+/* ---------- search / filter bars (design only) ---------- */
+
+.bo_search_input,
+.bo_filter_input {
+    font-size: 16px;
+    padding: 6px;
+    border: 2px solid rgb(28, 156, 191);
+    border-radius: 10px;
+}
+
+.bo_search_input {
+    min-width: 280px;
+}
+
+.bo_filter_input {
+    min-width: 150px;
+}
+
+.bo_select_row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0px;
+    font-size: 18px;
+}
+
+
+/* ---------- table ---------- */
+
+.bo_table_box {
+    height: auto;
+    max-height: 500px;
+}
+
+.bo_table td {
+    white-space: nowrap;
+    font-size: 16px !important;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.bo_action_cell a {
+    text-decoration: none;
+    color: rgb(28, 122, 169);
+    font-weight: bold;
+}
+
+.bo_action_cell a:hover {
+    text-decoration: underline;
+}
+
+.bo_action_cell a.bo_remove_link {
+    color: rgb(188, 83, 79);
+}
+
+
+/* message above the submit button (green = success, red = rejected) */
+.bo_form_message {
+    margin: 18px 0px 0px 0px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.bo_form_message:empty {
+    display: none;
+}
+
+.bo_message_success {
+    color: green;
+}
+
+.bo_message_error {
+    color: red;
+}
+
+
+/* message at the top-middle of the screen (shows 3 seconds) */
+.bo_top_message {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 5000;
+    min-width: 300px;
+    max-width: 90%;
+    padding: 14px 28px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+.bo_top_message.bo_message_success {
+    border: 2px solid green;
+}
+
+.bo_top_message.bo_message_error {
+    border: 2px solid red;
+}
+
+/* ---------- buttons ---------- */
+
+.bo_btn,
+.bo_btn_gray,
+.bo_btn_link {
+    display: inline-block;
+    font-size: 18px;
+    padding: 8px 22px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.bo_btn,
+.bo_btn_link {
+    background-color: rgb(43, 164, 164);
+}
+
+.bo_btn:hover,
+.bo_btn_link:hover {
+    background-color: rgb(38, 146, 146);
+}
+
+.bo_btn_gray {
+    background-color: gray;
+}
+
+.bo_btn_gray:hover {
+    background-color: #555;
+}
+
+.bo_btn_row {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+
+/* ---------- forms ---------- */
+
+.bo_form_section {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0px;
+}
+
+.bo_form_box {
+    background-color: white;
+    width: 50%;
+    padding: 25px 30px 30px 30px;
+    border-radius: 10px;
+    box-shadow: 4px 4px 10px -10px black;
+}
+
+.bo_form_title {
+    font-size: 26px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.bo_form_subtitle {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.bo_form_group {
+    margin-bottom: 14px;
+}
+
+.bo_label {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.bo_input {
+    width: 100%;
+    font-size: 18px;
+    padding: 7px;
+    border: 1px solid black;
+    background-color: white;
+}
+
+.bo_input[readonly] {
+    background-color: #eee;
+}
+
+.bo_input_error {
+    border: 2px solid red !important;
+}
+
+.bo_input_ok {
+    border: 2px solid green !important;
+}
+
+/* message box (looks like the browser's default validation box) */
+.bo_error {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+    max-width: 100%;
+    margin: 10px 0px 0px 0px;
+    padding: 10px 14px;
+    background-color: white;
+    border: 1px solid #c8c8c8;
+    border-radius: 4px;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.3);
+    font-size: 16px;
+    color: #333;
+}
+
+.bo_error::before {
+    content: "!";
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    line-height: 22px;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    background-color: #f58a1f;
+    border-radius: 4px;
+}
+
+.bo_error::after {
+    content: "";
+    position: absolute;
+    top: -6px;
+    left: 18px;
+    width: 10px;
+    height: 10px;
+    background-color: white;
+    border-left: 1px solid #c8c8c8;
+    border-top: 1px solid #c8c8c8;
+    transform: rotate(45deg);
+}
+
+.bo_error:empty {
+    display: none;
+}
+
+.bo_link_text a {
+    text-decoration: none;
+    color: rgb(28, 122, 169);
+    font-weight: bold;
+}
+
+.bo_link_text a:hover {
+    text-decoration: underline;
+}
+
+
+/* ---------- registration page ---------- */
+
+.bo_reg_section {
+    display: flex;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+.bo_reg_box {
+    background-color: white;
+    width: 90%;
+    padding: 25px 35px 30px 35px;
+    border-radius: 10px;
+}
+
+.bo_reg_logo {
+    text-align: center;
+}
+
+.bo_form_row {
+    display: flex;
+    gap: 40px;
+}
+
+.bo_form_col {
+    flex: 1;
+}
+
+
+/* ---------- seat management ---------- */
+
+.bo_seat_legend {
+    display: flex;
+    gap: 25px;
+    margin: 10px 0px 20px 0px;
+    font-size: 17px;
+}
+
+.bo_seat_example {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    margin-right: 5px;
+    border-radius: 3px;
+}
+
+.bo_seat_map {
+    background-color: white;
+    width: 420px;
+    padding: 25px;
+    margin: 10px 0px 20px 0px;
+    border-radius: 10px;
+}
+
+.bo_seat_row {
+    display: flex;
+    gap: 10px;
+    margin: 12px 0px;
+}
+
+.bo_seat {
+    flex: 1;
+    padding: 12px 0px;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+}
+
+.bo_seat_booked {
+    background-color: #d9534f;
+}
+
+.bo_seat_available {
+    background-color: #28a745;
+}
+
+.bo_seat_blocked {
+    background-color: #6c757d;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* -----------------Admin Panel CSS -------------*/
+
+.search-bar-sec{
+    display: flex;
+}
+
+.search-bar{
+    font-size:18px;
+    min-width: 300px;
+    border: 2px solid rgb(28, 156, 191);
+    padding: 5px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.search-bar-btn{
+    font-size: 18px;
+    font-width: bold;
+    background-color:rgb(28, 156, 191);
+    color:white;
+    min-width: 100px;
+    border: none;
+    padding: 5px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.search-bar-btn:hover{
+    background-color: rgb(24, 129, 158);
+    cursor: pointer;
+}
+
+
+
+/* ----------------------Admin - Income Page ------------------------------------- */
+
+
+.data-box-income{
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 8px 8px 10px -10px rgb(110, 110, 110);
+    min-width: 210px;
+}
+
+#incomepage-td-title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+#income-td-selector{
+    background-color: rgb(106, 186, 197);
+    color:white;
+    min-width: 150px;
+    font-size: 18px;
+    padding: 3px 20px;
+    border-radius: 5px;
+    border: 2px solid rgb(35, 150, 125);
+    font-weight: bold;
+}
+
+
+
+
+/* ----------------------Admin - User Page ------------------------------------- */
+
+.split-section{
+    display: flex;
+    justify-content: space-between;
+}
+
+.split-section-left{
+    width: 70%;
+}
+
+#userpage-td-selector{
+    background-color: rgb(106, 186, 197);
+    color:white;
+    min-width: 150px;
+    font-size: 18px;
+    padding: 3px 20px;
+    border-radius: 5px;
+    border: 2px solid rgb(35, 150, 125);
+    font-weight: bold;
+}
+
+.split-section-right{
+    min-width: 420px;
+    padding: 15px 0px;
+}
+
+.modify-user-info-table{
+    background-color: white;
+    box-shadow: 4px 4px 10px -10px black;
+    border-radius: 10px;
+}
+.modify-user-info-table th{
+    font-size: 22px;
+    height: 55px;
+    text-align: center;
+}
+.modify-user-info-table tr{
+    border-bottom: none;
+}
+.modify-user-info-table td{
+    text-align: center;
+}
+.modify-user-info-table-btn{
+    min-width: 85px;
+    font-size: 18px;
+    color: white;
+    background-color: rgb(106, 186, 197);
+    padding: 5px;
+    font-weight: bold;
+    border: 1.5px solid rgb(109, 109, 109);
+    border-radius: 5px;
+}
+.modify-user-info-table-btn:hover{
+    cursor: pointer;
+    background-color: rgb(74, 143, 148);
+}
+.delete-btn{
+    background-color: rgb(207, 103, 99) !important;
+}
+.delete-btn:hover{
+    background-color: rgb(147, 61, 58) !important;
+}
+
+
+/* ----------------------Admin - Bus Operator ------------------------------------- */
+
+.data-box-bo{
+    min-width: 200px;
+}
+
+.data-box-link{
+    color:rgb(28, 122, 169);
+    font-size: 18px;
+}
+
+.data-box-link:hover{
+    color: rgb(43, 166, 227);
+}
+
+.removebo {
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.removebo:hover {
+    text-decoration: underline;
+}
+
+#join-request-section{
+    padding-top: 10px;
+    display: flex;
+}
+
+#join-request-section2{
+    padding: 15px 0px;
+    width: 100%;
+    background-color: white;
+    font-size: 18px;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 8px 8px 10px -10px rgb(112, 112, 112);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.join-request-section3{
+    width: 95%;
+    height: 50px;
+    background-color: rgb(27, 171, 162);
+    border-radius: 10px;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 300;
+    color: white;
+}
+#join-request-section3-btn{
+    background-color: white;
+    color: black;
+    font-size: 24px;
+    padding: 0px 5px;
+    border: 2px solid rgb(118, 118, 118);
+    border-radius: 5px;
+}
+
+#join-request-section3-btn:hover{
+    background-color: rgb(231, 228, 228);
+    cursor: pointer;
+}
+
+#join-request-section4{
+    width: 95%;
+    background-color: rgb(118, 142, 141);
+    border-radius: 10px;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+    color: white;
+}
+
+.join-request-table{
+    width: 100%;
+}
+
+.join-request-table td{
+    padding: 10px;
+}
+
+.join-request-table tr td:first-child{
+    width: 20%;
+}
+
+#join-request-table-btn-sec{
+    display: flex;
+    justify-content: right;
+    gap: 35px;
+}
+
+.join-request-table-btn{
+    background-color: rgb(40, 161, 133);
+    color: white;
+    width: 200px;
+    border: 2px solid white;
+    font-size: 18px;
+    padding: 10px;
+
+}
+
+.join-request-table-btn:hover{
+    background-color: rgb(12, 107, 85);
+    cursor: pointer;
+}
+
+.join-request-table-btn2{
+    background-color: rgb(161, 40, 40) !important;
+}
+
+.join-request-table-btn2:hover{
+    background-color: rgb(119, 29, 29) !important;
+    cursor: pointer;
+}
+
+
+
+/* ----------------------Admin - About Us ------------------------------------- */
+
+
+
+.about-p{
+    font-size: 18px;
+    text-align: justify;
+    padding: 5px 0px;
+}
+
+.title-section-about li {
+    display: list-item;
+    font-size: 18px;
+    padding-top: 8px;
+}
+
+.title-section-about li h3,
+.title-section-about li p {
+    display: inline;
+}
+
+
+
+/* ----------------------Admin - Add Admin ------------------------------------- */
+
+
+
+.add-admin-body-contents {
+    padding: 20px 15px;
+    display: flex;
+    justify-content: center;
+}
+
+#add-admin-form {
+    width: 50%;
+}
+
+#add-admin-form-sec {
+    background-color: white;
+    width: 100%;
+    border-radius: 10px;
+    padding: 15px;
+    min-height: 500px;
+}
+
+#add-admin-title {
+    font-size: 26px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#add-admin-input-area {
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+#add-admin-input-area div{
+    font-size: 18px;;
+}
+
+#addAdmin_Gender:hover{
+    cursor: pointer;
+}
+
+#addAdmin_SubmitBtn{
+    background-color: rgb(23, 172, 125);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    width: 99%;
+    border: 2px solid rgb(23, 172, 125);
+    padding: 8px;
+}
+
+#addAdmin_SubmitBtn:hover{
+    background-color: rgb(17, 130, 94);
+    cursor: pointer;
+}
+
+
+/* ----------------------Admin - Edit Profile ------------------------------------- */
+
+
+#profile-info-sec, #edit-profile-info-sec, #change-password-sec{
+    padding: 20px 0px;
+}
+
+#profile-info-sec2, #edit-profile-info-sec2, #change-password-sec2{
+    background-color: white;
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.profile-info-table{
+    font-size: 18px;
+}
+
+.profile-info-table td{
+    padding: 10px 18px;
+}
+
+.profile-info-table th{
+    font-size: 25px;
+    text-align: left;
+    padding: 5px 10px;
+}
+
+.profile-info-sec-btn, .edit-profile-info-btn, .change-password-btn{
+    background-color: rgb(44, 151, 204);
+    color: white;
+    min-width: 140px;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.profile-info-sec-btn:hover, .edit-profile-info-btn:hover, .change-password-btn:hover{
+    background-color: rgb(37, 128, 174);
+    cursor: pointer;
+}
+
+.edit-profile-info-textbox, .change-password-textbox{
+    width: 320px;
+    padding: 5px;
+    font-size: 18px;
+}
+
+
+
+
+
+
+.admin-textbox{
+    width: 99%;
+    font-size: 18px;
+    padding: 7px;
+    border: 1px solid black;
+}
+
+.errorMsg{
+    color: red !important;
+    margin: none !important;
+    padding: none !important;
+    font-size: 18px !important;
+}
+
+.aBtn{
+    background-color: rgb(43, 164, 164);
+    color: white;
+    padding: 5px;
+    font-size: 18px;
+    min-width: 180px;
+    border: none;
+    border-radius: 10px;
+}
+
+.aBtn:hover{
+    background-color: rgb(38, 146, 146);
+    cursor: pointer;
+}
+
+
+.admin-submit-btn{
+    background-color: rgb(43, 164, 164);
+    color: white;
+    width: 99%;
+    padding: 5px;
+    font-size: 18px;
+    min-width: 180px;
+    border: none;
+}
+
+.admin-submit-btn:hover{
+    background-color: rgb(38, 146, 146);
+    cursor: pointer;
+}
+
+
+
+
+#addAdmin-BusOp-Sec{
+    padding: 25px 0px;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    
+}
+
+#addAdmin-BusOp-Sec2{
+    padding: 35px 15px;
+    background-color: white;
+    width: 45%;
+    border-radius: 10px;
+    box-shadow: 4px 4px 10px -10px black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 18px;
+}
+
+.td1{
+    vertical-align: top;
+    padding-top: 10px;
+}
+
+.split-section-right p{
+    text-align: left;
+}
+
+
+
+
+
+/*--------------------------Welcome Page---------------------------*/
+
+
+
+.welcome-sec{
+    width: 100%;
+    padding: 15px;
+    display: flex;
+}
+
+.welcome-sec-img{
+    width: 25%;
+    padding: 20px;
+}
+
+.welcome-sec-text{
+    width: 50%;
+    text-align: center;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#welcome{
+    font-size: 68px;
+    font-weight: bold;
+}
+
+.welcome-sec-text p{
+    font-size: 25px;
+    margin: 0px;
+    padding: 10px;
+}
+
+.create-account-sec{
+    padding: 15px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.passenger-create-acc-sec, .bus-operator-create-acc-sec{
+    width: 48%;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 4px 4px 10px -5px black;
+    padding: 10px 25px;
+    border-radius: 10px;
+    display: flex;
+    border: 2px solid rgb(126, 126, 126);
+}
+
+.passenger-create-acc-sec-l, .bus-operator-create-acc-sec-l{
+    width: 50%;
+    text-align: left;
+    font-size: 22px;
+}
+
+.passenger-create-acc-sec-l p, .bus-operator-create-acc-sec-l p{
+    margin: 0px;
+    padding-top: 13px;
+}
+.passenger-create-acc-sec-r, .bus-operator-create-acc-sec-r{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.passenger-create-acc-sec-r div img{
+    height: 200px;
+    width: 100%;
+    padding-bottom: 10px;
+}
+
+.passenger-create-acc-sec-r div{
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+}
+
+#pessenger-create-acc-btn, #bo-create-acc-btn{
+    background-color: rgb(33, 160, 189);
+    color: white;
+    font-size: 25px;
+    padding: 5px;
+    width: 240px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+}
+
+#pessenger-create-acc-btn:hover, #bo-create-acc-btn:hover{
+    cursor: pointer;
+    background-color: rgb(31, 150, 176);
+    padding-left: 20px;
+}
+
+.bold-text{
+    font-size: 28px;
+    font-weight: bold;
+}
+
+
+.bus-operator-create-acc-sec-r div img{
+    width: 100%;
+    padding-bottom: 10px;
+    height: 250px;
+}
+
+.bus-operator-create-acc-sec-l div{
+    display: flex;
+    padding-top: 25px;
+}
+
+#about-us-sec, #contact-us-sec, #follow-us-sec{
+    text-align: center;
+    padding: 35px 22px;
+}
+
+#about-us-sec h1, #contact-us-sec h1, #follow-us-sec h1{
+    font-size: 35px;
+}
+
+#about-us-sec p , #contact-us-sec p, #follow-us-sec p{
+    font-size: 22px;
+    text-align: justify;
+}
+
+#contact-us-sec h3, #follow-us-sec h3{
+        font-size: 23px;
+        text-align: left;
+}
+
+#contact-us-sec ul, #follow-us-sec ul{
+        font-size: 22px;
+        text-align: left;
+}
+
+#contact-us-sec ul li, #follow-us-sec ul li{
+    padding: 5px;
+}
+
+#follow-us-sec div{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#follow-us-sec a{
+    text-decoration: none;
+    color: rgb(30, 122, 228);
+}
+
+#follow-us-sec a:hover{
+    color: rgb(228, 30, 30);
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+
+#navbar {
+    background-color: rgb(43, 43, 43);
+    background-image: url(image/navbar-bg.jpeg);
+    background-size: 100% 100%;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    background-position: center;
+    width: 100%;
+    height: 250px;
+}
+
+#navbar img{
+    width: 180px;
+}
+
+#navbar p{
+    color: white;
+    margin: 0px;
+    padding: 15px;
+    text-shadow: black;
+    font-size: 18px;
+}
+
+.index-body-contents{
+    background-color: white;
+}
+
+
+
+
+
+
+
+/* ----------------------Login Page ------------------------------------- */
+
+
+.l-body {
+    background-color: antiquewhite;
+    background-image: url(image/bg.jpeg);
+    background-size: 100% 100%;
+    min-height: 100vh;
+    display: flex;
+    font-family: sans-serif;
+    width: 100%;
+}
+
+.l-logo {
+    width: 200px;
+}
+
+#loginpage {
+    width: 60%;
+    height: 600px;
+    margin: auto;
+    table-layout: fixed;
+    border-spacing: 0;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgb(36, 36, 36);
+}
+
+#l-lp_imgsec {
+    width: 60%;
+    height: 600px;
+    padding: 0;
+}
+
+.l-img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    display: block;
+}
+
+#l-lp_formsec {
+    width: 340px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+#l-loginForm p {
+    font-size: 18px;
+    text-align: left;
+    margin-left: 25px;
+    padding: 0;
+}
+
+.l-textbox {
+    width: 305px;
+    height: 35px;
+    margin: 10px;
+    border-radius: 10px;
+    font-size: 18px;
+    padding-left: 10px;
+    border: 3px solid rgb(13, 162, 167);
+}
+
+#l-loginbtn {
+    background-color: rgb(13, 162, 167);
+    width: 320px;
+    height: 35px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#l-loginbtn:hover {
+    background-color: rgb(15, 151, 156);
+}
+
+#l-links {
+    color: rgb(15, 134, 138);
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#l-links:hover {
+    color: rgb(15, 134, 138);
+}
+
+#l-lp_formsec a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.l-errorMsg{
+    color: red !important;
+    margin: none !important;
+    padding: none !important;
+    font-size: 18px !important;
+}
+
+
+
+/* ----------------------Passenger Registration Page ------------------------------------- */
+
+
+#p_reg_page{
+    width: 65%;
+    height: 650px;
+    margin: auto;
+    table-layout: fixed;
+    border-spacing: 0;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgb(144, 191, 232);
+}
+
+#prp_imgsec {
+    width: 55%;
+    height: 650px;
+    padding: 0;
+}
+
+#prp_formsec {
+    width: 650px;
+    background-color: white;
+    text-align: center;
+}
+
+.prp_textbox{
+    width: 390px;
+    height: 35px;
+    margin: 10px;
+    border-radius: 10px;
+    font-size: 18px;
+    padding-left: 10px;
+    border: 3px solid rgb(13, 162, 167);
+}
+.prp_textbox2{
+    width: 174px;
+    height: 35px;
+    margin: 16.5px;
+    border-radius: 10px;
+    font-size: 18px;
+    padding-left: 10px;
+    border: 3px solid rgb(13, 162, 167);
+}
+.prp_sbox{
+    width: 137.5px;
+    height: 35px;
+    margin: 10px;
+    border-radius: 10px;
+    font-size: 18px;
+    padding-left: 10px;
+    border: 3px solid rgb(13, 162, 167);
+}
+#pregbtn{
+    background-color: rgb(13, 162, 167);
+    width: 407px;
+    height: 35px;
+    margin: 10px;
+    border: 8px;
+    border-radius: 10px;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+#pregbtn:hover{
+    background-color:rgb(15, 151, 156);
+}
