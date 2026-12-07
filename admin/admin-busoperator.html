@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Bus Operator</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="admin.html">
+            <img src="../image/tripnexalogo.png" alt="TripNexa Logo" id="logo">
+        </a>
+
+        <div class="slider">
+            <div class="slider-items">
+                <a href="admin.html">Home</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="admin_income.html">Income</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="admin-users.html">Users</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="admin-busoperator.html">Bus Operator</a>
+            </div>
+
+            <div class="slider-item-dropdown">
+                More
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="admin-bus-details.html">Bus Details</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="admin-bookings-details.html">Booking Details</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="admin-add-admin.html">Add Admin</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="admin-about.html">About</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-item-dropdown">
+                Profile
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="admin-editprofile.html">Edit Profile</a>
+                    </div>
+                    <div class="sdi-option-logout">
+                        <a href="../index.html">Logout</a>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+
+    <!-----------Body------------->
+
+
+    <div class="body-contents">
+        <div class="title-section">
+            <div class="page-name">Bus Opearator Info Page</div>
+        </div>
+
+
+
+        <!----------- Box DATA ----------->
+
+        <div class="data-box-section">
+            <div class="data-box data-box-bo">
+                <div class="data-box-title">Total Operators</div>
+                <div class="data-box-data text-color-green">129
+                </div>
+            </div>
+
+            <div class="data-box data-box-bo">
+                <div class="data-box-title">New Joined (Nov)</div>
+                <div class="data-box-data text-color-red">0
+                </div>
+            </div>
+
+            <div class="data-box data-box-bo">
+                <div class="data-box-title">New Joined (2026)</div>
+                <div class="data-box-data text-color-green">29
+                </div>
+            </div>
+
+            <div class="data-box data-box-bo">
+                <div class="data-box-title">Total Buses</div>
+                <div class="data-box-data text-color-blue">1,261
+                </div>
+            </div>
+
+            <div class="data-box data-box-bo">
+                <div class="data-box-title">Total Seats</div>
+                <div class="data-box-data text-color-blue">37,022
+                </div>
+            </div>
+
+            <div class="data-box data-box-bo">
+                <div class="data-box-title">Join Request</div>
+                <div class="data-box-data text-color-red">1
+                    <div>
+                        <a href="#join-request-section" class="data-box-link">View Request ></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+
+        <!----------- DATA in Table ----------->
+
+
+        <div class="data-table-section">
+            <div class="data-table-section2">
+                <div class="data-table-section3">
+                    <div class="data-table-title">
+                        Bus Operators Info.
+                    </div>
+                    <div class="data-table-others">
+
+                        <a href="admin-add-bo.html"><button class="aBtn">+ Add Bus Operator</button></a>
+
+                        <div class="search-bar-sec">
+                            <input type="text" placeholder="search here.." class="search-bar">
+                            <input type="button" value="Search" class="search-bar-btn">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table-container">
+                    <table class="table">
+                        <tr class="table-headers">
+                            <td>Operator ID</td>
+                            <td>Company Name</td>
+                            <td>Co. Registration No.</td>
+                            <td>Total Busses</td>
+                            <td>Total Seats</td>
+                            <td>Co. Address</td>
+                            <td>Email Address</td>
+                            <td>Mobile No.</td>
+                            <td>Remove BO</td>
+                        </tr>
+
+                        <tr>
+                            <td>OP00000001</td>
+                            <td>Green Line Paribahan</td>
+                            <td>REG-2020-00125</td>
+                            <td>25</td>
+                            <td>1000</td>
+                            <td>Mohakhali, Dhaka</td>
+                            <td>greenline@example.com</td>
+                            <td>01712345678</td>
+                            <td><a href="#" class="removebo">Remove</a></td>
+                        </tr>
+                        <tr>
+                            <td>OP00000002</td>
+                            <td>Hanif Enterprise</td>
+                            <td>REG-2019-00234</td>
+                            <td>18</td>
+                            <td>720</td>
+                            <td>Gabtoli, Dhaka</td>
+                            <td>hanif@example.com</td>
+                            <td>01812345678</td>
+                            <td><a href="#" class="removebo">Remove</a></td>
+                        </tr>
+                        <tr>
+                            <td>OP00000003</td>
+                            <td>Shyamoli Paribahan</td>
+                            <td>REG-2021-00345</td>
+                            <td>20</td>
+                            <td>800</td>
+                            <td>Technical, Dhaka</td>
+                            <td>shyamoli@example.com</td>
+                            <td>01912345678</td>
+                            <td><a href="#" class="removebo">Remove</a></td>
+                        </tr>
+                        <tr>
+                            <td>OP00000004</td>
+                            <td>Desh Travels</td>
+                            <td>REG-2022-00456</td>
+                            <td>15</td>
+                            <td>600</td>
+                            <td>Kalabagan, Dhaka</td>
+                            <td>deshtravels@example.com</td>
+                            <td>01612345678</td>
+                            <td><a href="#" class="removebo">Remove</a></td>
+                        </tr>
+                        <tr>
+                            <td>OP00000005</td>
+                            <td>Saintmartin Paribahan</td>
+                            <td>REG-2020-00567</td>
+                            <td>12</td>
+                            <td>480</td>
+                            <td>Arambagh, Dhaka</td>
+                            <td>saintmartin@example.com</td>
+                            <td>01723456789</td>
+                            <td><a href="#" class="removebo">Remove</a></td>
+                        </tr>
+                        <tr>
+                            <td>OP00000006</td>
+                            <td>ENA Transport</td>
+                            <td>REG-2018-00678</td>
+                            <td>22</td>
+                            <td>880</td>
+                            <td>Uttara, Dhaka</td>
+                            <td>ena@example.com</td>
+                            <td>01823456789</td>
+                            <td><a href="#" class="removebo">Remove</a></td>
+                        </tr>
+                        <tr>
+                            <td>OP00000007</td>
+                            <td>Unique Service</td>
+                            <td>REG-2023-00789</td>
+                            <td>16</td>
+                            <td>640</td>
+                            <td>Panthapath, Dhaka</td>
+                            <td>unique@example.com</td>
+                            <td>01923456789</td>
+                            <td><a href="#" class="removebo">Remove</a></td>
+                        </tr>
+                        <tr>
+                            <td>OP00000008</td>
+                            <td>Eagle Paribahan</td>
+                            <td>REG-2021-00890</td>
+                            <td>14</td>
+                            <td>560</td>
+                            <td>Jatrabari, Dhaka</td>
+                            <td>eagle@example.com</td>
+                            <td>01623456789</td>
+                            <td><a href="#" class="removebo">Remove</a></td>
+                        </tr>
+                        <tr>
+                            <td>OP00000009</td>
+                            <td>Royal Coach</td>
+                            <td>REG-2019-00901</td>
+                            <td>12</td>
+                            <td>480</td>
+                            <td>Malibagh, Dhaka</td>
+                            <td>royalcoach@example.com</td>
+                            <td>01734567890</td>
+                            <td><a href="#" class="removebo">Remove</a></td>
+                        </tr>
+                        <tr>
+                            <td>OP00000010</td>
+                            <td>TR Travels</td>
+                            <td>REG-2022-01012</td>
+                            <td>8</td>
+                            <td>320</td>
+                            <td>Mirpur, Dhaka</td>
+                            <td>trtravels@example.com</td>
+                            <td>01834567890</td>
+                            <td><a href="#" class="removebo">Remove</a></td>
+                        </tr>
+                        <tr>
+                            <td>OP00000011</td>
+                            <td>Eagle Paribahan</td>
+                            <td>REG-2021-00890</td>
+                            <td>14</td>
+                            <td>560</td>
+                            <td>Jatrabari, Dhaka</td>
+                            <td>eagle@example.com</td>
+                            <td>01623456789</td>
+                            <td><a href="#" class="removebo">Remove</a></td>
+                        </tr>
+                        <tr>
+                            <td>OP00000012</td>
+                            <td>Royal Coach</td>
+                            <td>REG-2019-00901</td>
+                            <td>12</td>
+                            <td>480</td>
+                            <td>Malibagh, Dhaka</td>
+                            <td>royalcoach@example.com</td>
+                            <td>01734567890</td>
+                            <td><a href="#" class="removebo">Remove</a></td>
+                        </tr>
+                        <tr>
+                            <td>OP00000013</td>
+                            <td>TR Travels</td>
+                            <td>REG-2022-01012</td>
+                            <td>8</td>
+                            <td>320</td>
+                            <td>Mirpur, Dhaka</td>
+                            <td>trtravels@example.com</td>
+                            <td>01834567890</td>
+                            <td><a href="#" class="removebo">Remove</a></td>
+                        </tr>
+                        <tr>
+                            <td>OP00000014</td>
+                            <td>Eagle Paribahan</td>
+                            <td>REG-2021-00890</td>
+                            <td>14</td>
+                            <td>560</td>
+                            <td>Jatrabari, Dhaka</td>
+                            <td>eagle@example.com</td>
+                            <td>01623456789</td>
+                            <td><a href="#" class="removebo">Remove</a></td>
+                        </tr>
+                        <tr>
+                            <td>OP00000015</td>
+                            <td>Royal Coach</td>
+                            <td>REG-2019-00901</td>
+                            <td>12</td>
+                            <td>480</td>
+                            <td>Malibagh, Dhaka</td>
+                            <td>royalcoach@example.com</td>
+                            <td>01734567890</td>
+                            <td><a href="#" class="removebo">Remove</a></td>
+                        </tr>
+                        <tr>
+                            <td>OP00000016</td>
+                            <td>TR Travels</td>
+                            <td>REG-2022-01012</td>
+                            <td>8</td>
+                            <td>320</td>
+                            <td>Mirpur, Dhaka</td>
+                            <td>trtravels@example.com</td>
+                            <td>01834567890</td>
+                            <td><a href="#" class="removebo">Remove</a></td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-----------------------Join Request Section-------------------------->
+
+
+        <div id="join-request-section">
+            <div id="join-request-section2">
+
+                <h2>Join Requests (1)</h2>
+
+                <div class="join-request-section3">
+                    <div>ABC Poribahan</div>
+                    <div>EXW23101A23</div>
+                    <div>Gabtoli, Dhaka</div>
+                    <div>
+                        <a href="#join-request-section4">
+                            <button id="join-request-section3-btn">Details🔻</button>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div class="join-request-section4" id="join-request-section4">
+                    <table class="join-request-table">
+                        <tr>
+                            <td>Company Name</td>
+                            <td> :</td>
+                            <td>ABC Poribahan </td>
+                        </tr>
+                        <tr>
+                            <td>Co. Registration No.</td>
+                            <td> :</td>
+                            <td>EXW23101A23</td>
+                        </tr>
+                        <tr>
+                            <td>Company Address</td>
+                            <td> :</td>
+                            <td>Gabtoli, Dhaka</td>
+                        </tr>
+                        <tr>
+                            <td>Email Address</td>
+                            <td> :</td>
+                            <td>abcporibahan@example.com</td>
+                        </tr>
+                        <tr>
+                            <td>Phone No.</td>
+                            <td> :</td>
+                            <td>01712345678</td>
+                        </tr>
+                        <tr>
+                            <td>Authorized Person</td>
+                            <td> :</td>
+                            <td>Abdur Rahman</td>
+                        </tr>
+
+                        <tr>
+                            <td colspan="3">
+                                <div id="join-request-table-btn-sec">
+                                    <button class="join-request-table-btn">Appprove</button>
+                                    <button class="join-request-table-btn">Take More Time</button>
+                                    <button class="join-request-table-btn join-request-table-btn2">Reject</button>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!------------------------Footer Section------------------------>
+
+    <div class="footer">
+        <img src="../image/tripnexlaogo2.png" alt="TripNexa Logo" width="140px"><br><br>
+
+        Your Journey, Our Responsibility.
+
+        <div class="footer-contents">
+            <div class="footer-contact-info">
+                <div>
+                    <p class="text-bold">Customer Support:</p>
+                    <p>Email: tripnextasupport@gmail.com</p>
+                    <p>Mobile No: 1888</p>
+                </div>
+            </div>
+            <div class="footer-socials">
+                <div>
+                    <p class="text-bold">Social Media:</p>
+                    <p><a href="#">Facebook Page</a></p>
+                    <p><a href="#">Facebook Group</a></p>
+                    <p><a href="#">Instragram</a></p>
+                </div>
+
+            </div>
+        </div>
+        © 2026 TripNexa. All Rights Reserved.
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Bus Operator</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="admin.html">
+            <img src="../image/tripnexalogo.png" alt="TripNexa Logo" id="logo">
+        </a>
+
+        <div class="slider">
+            <div class="slider-items">
+                <a href="admin.html">Home</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="admin_income.html">Income</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="admin-users.html">Users</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="admin-busoperator.html">Bus Operator</a>
+            </div>
+
+            <div class="slider-item-dropdown">
+                More
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="admin-bus-details.html">Bus Details</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="admin-bookings-details.html">Booking Details</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="admin-add-admin.html">Add Admin</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="admin-about.html">About</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-item-dropdown">
+                Profile
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="admin-editprofile.html">Edit Profile</a>
+                    </div>
+                    <div class="sdi-option-logout">
+                        <a href="../index.html">Logout</a>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+
+    <!-----------Body------------->
+
+
+    <div class="body-contents">
+
+        <!----------------------------------Add Bus Operator Sec------------------------------------->
+
+
+
+        <div id="addAdmin-BusOp-Sec">
+            <div id="addAdmin-BusOp-Sec2">
+                <h2>Add Bus Operator</h2>
+                <form>
+                    <table>
+                        <tr>
+                            <td class="td1">
+                                <label>Authorized Person's Name:</label>
+                            </td>
+                            <td>
+                                <input type="text" id="a-bo-name" class="admin-textbox" placeholder="full name">
+                                <p id="a-bo-name-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="td1">
+                                <label>Email Address:</label>
+                            </td>
+                            <td>
+                                <input type="email" id="a-bo-email" class="admin-textbox"placeholder="e.g. company@gmail.com">
+                                <p id="a-bo-email-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="td1">
+                                <label>Phone Number:</label>
+                            </td>
+                            <td>
+                                <input type="text" id="a-bo-phone"  class="admin-textbox" placeholder="e.g. 01XXXXXXXXX">
+                                <p id="a-bo-phone-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="td1">
+                                <label>Password:</label>
+                            </td>
+                            <td>
+                                <input type="password" id="a-bo-pass" class="admin-textbox">
+                                <p id="a-bo-pass-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="td1">
+                                <label>Confirm Password:</label>
+                            </td>
+                            <td>
+                                <input type="password" id="a-bo-confirm-pass" class="admin-textbox">
+                                <p id="a-bo-confirm-pass-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="td1">
+                                <label>Company Name:</label>
+                            </td>
+                            <td>
+                                <input type="text" id="a-bo-cname" class="admin-textbox" placeholder="e.g. ABC Company">
+                                <p id="a-bo-cname-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="td1">
+                                <label>Co. Registration No:</label>
+                            </td>
+                            <td>
+                                <input type="text" id="a-bo-regNo" class="admin-textbox" placeholder="e.g. 01XABC09A">
+                                <p id="a-bo-regNo-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="td1">
+                                <label>Company Address:</label>
+                            </td>
+                            <td>
+                                <input type="text" id="a-bo-address" class="admin-textbox" placeholder="e.g. Green Road, Dhaka">
+                                <p id="a-bo-address-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <label>Registration Papers:</label>
+                            </td>
+                            <td>
+                                <input type="file" id="a-bo-papers" class="admin-textbox">
+                                <p id="a-bo-papers-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <input type="submit" id="a-bo-submit-btn" class="admin-submit-btn">
+                            </td>
+                        </tr>
+                    </table>
+                </form>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+    <!------------------------Footer Section------------------------>
+
+    <div class="footer">
+        <img src="../image/tripnexlaogo2.png" alt="TripNexa Logo" width="140px"><br><br>
+
+        Your Journey, Our Responsibility.
+
+        <div class="footer-contents">
+            <div class="footer-contact-info">
+                <div>
+                    <p class="text-bold">Customer Support:</p>
+                    <p>Email: tripnextasupport@gmail.com</p>
+                    <p>Mobile No: 1888</p>
+                </div>
+            </div>
+            <div class="footer-socials">
+                <div>
+                    <p class="text-bold">Social Media:</p>
+                    <p><a href="#">Facebook Page</a></p>
+                    <p><a href="#">Facebook Group</a></p>
+                    <p><a href="#">Instragram</a></p>
+                </div>
+
+            </div>
+        </div>
+        © 2026 TripNexa. All Rights Reserved.
+    </div>
+
+    <script src="admin-add-bo.js"></script>
+
+</body>
+
+</html>
