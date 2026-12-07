@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripNexa Bus Operator Registration</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <!-----------Body------------->
+
+    <div class="bo_reg_section">
+        <div class="bo_reg_box">
+            <div class="bo_reg_logo">
+                <img src="../image/tripnexalogo.png" alt="TripNexa logo" id="logo">
+            </div>
+            <div class="bo_form_title">Bus Operator Registration</div>
+
+            <form id="bo_reg_form" class="bo_form" action="#" method="post" enctype="multipart/form-data" novalidate>
+                <div class="bo_form_row">
+                    <div class="bo_form_col">
+                        <div class="bo_form_subtitle">Account Information</div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_reg_name">Authorized Person's Name:</label>
+                        <input type="text" id="bo_reg_name" name="authorizedName" class="bo_input" placeholder="Enter Full Name">
+                        <p id="bo_reg_name_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_reg_email">Email Address:</label>
+                        <input type="email" id="bo_reg_email" name="email" class="bo_input" placeholder="e.g. company@gmail.com">
+                        <p id="bo_reg_email_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_reg_phone">Phone Number:</label>
+                        <input type="text" id="bo_reg_phone" name="phone" class="bo_input" placeholder="e.g. 017XXXXXXXX">
+                        <p id="bo_reg_phone_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_reg_pass">Password:</label>
+                        <input type="password" id="bo_reg_pass" name="password" class="bo_input" placeholder="Enter Password">
+                        <p id="bo_reg_pass_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_reg_confirm_pass">Confirm Password:</label>
+                        <input type="password" id="bo_reg_confirm_pass" name="confirmPassword" class="bo_input" placeholder="Re-enter Password">
+                        <p id="bo_reg_confirm_pass_error" class="bo_error"></p>
+                    </div>
+                    </div>
+
+                    <div class="bo_form_col">
+                        <div class="bo_form_subtitle">Company Information</div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_reg_cname">Company Name:</label>
+                        <input type="text" id="bo_reg_cname" name="companyName" class="bo_input" placeholder="e.g. Green Line Porobahan">
+                        <p id="bo_reg_cname_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_reg_regno">Co. Registration No:</label>
+                        <input type="text" id="bo_reg_regno" name="registrationNumber" class="bo_input" placeholder="e.g. 01X3ED23">
+                        <p id="bo_reg_regno_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_reg_address">Company Address:</label>
+                        <input type="text" id="bo_reg_address" name="companyAddress" class="bo_input" placeholder="e.g. Green Road, Dhaka">
+                        <p id="bo_reg_address_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_reg_papers">Registration Papers:</label>
+                        <input type="file" id="bo_reg_papers" name="registrationPapers" class="bo_input">
+                        <p id="bo_reg_papers_error" class="bo_error"></p>
+                    </div>
+                    </div>
+                </div>
+
+                <p class="bo_note">*Registration approval may take up to 7 business days.</p>
+
+                <p class="bo_form_message"></p>
+
+                <div class="bo_btn_row">
+                    <button type="submit" class="bo_btn">Register</button>
+                </div>
+            </form>
+
+            <p class="bo_link_text">Already have an account? <a href="login.html">login</a></p>
+            <p class="bo_link_text">Wants to register as a passenger? <a href="p_registration.html">click here</a></p>
+        </div>
+    </div>
+
+    <!------------------------Footer Section------------------------>
+
+    <div class="footer">
+        <img src="../image/tripnexlaogo2.png" alt="TripNexa Logo" width="140px"><br><br>
+
+        Your Journey, Our Responsibility.
+
+        <div class="footer-contents">
+            <div class="footer-contact-info">
+                <div>
+                    <p class="text-bold">Customer Support:</p>
+                    <p>Email: tripnextasupport@gmail.com</p>
+                    <p>Mobile No: 1888</p>
+                </div>
+            </div>
+            <div class="footer-socials">
+                <div>
+                    <p class="text-bold">Social Media:</p>
+                    <p><a href="#">Facebook Page</a></p>
+                    <p><a href="#">Facebook Group</a></p>
+                    <p><a href="#">Instragram</a></p>
+                </div>
+
+            </div>
+        </div>
+        © 2026 TripNexa. All Rights Reserved.
+    </div>
+
+    <script src="../bus-op/busop.js"></script>
+
+</body>
+
+</html>
