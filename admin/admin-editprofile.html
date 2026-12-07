@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - User Info</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="admin.html">
+            <img src="../image/tripnexalogo.png" alt="TripNexa Logo" id="logo">
+        </a>
+
+        <div class="slider">
+            <div class="slider-items">
+                <a href="admin.html">Home</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="admin_income.html">Income</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="admin-users.html">Users</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="admin-busoperator.html">Bus Operator</a>
+            </div>
+
+            <div class="slider-item-dropdown">
+                More
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="admin-bus-details.html">Bus Details</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="admin-bookings-details.html">Booking Details</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="admin-add-admin.html">Add Admin</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="admin-about.html">About</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-item-dropdown">
+                Profile
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="admin-editprofile.html">Edit Profile</a>
+                    </div>
+                    <div class="sdi-option-logout">
+                        <a href="../index.html">Logout</a>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+
+    <!-----------Body------------->
+
+
+    <div class="body-contents">
+        <div class="title-section">
+            <div class="page-name">Edit Profile</div>
+        </div>
+
+
+
+        <div id="profile-info-sec">
+            <div id="profile-info-sec2">
+                <table class="profile-info-table">
+                    <tr>
+                        <th colspan="3">
+                            Profile Info
+                        </th>
+                    </tr>
+                    <tr>
+                        <td>First Name</td>
+                        <td>:</td>
+                        <td>Mr.</td>
+                    </tr>
+                    <tr>
+                        <td>Last Name</td>
+                        <td>:</td>
+                        <td>Admin</td>
+                    </tr>
+                    <tr>
+                        <td>Email: </td>
+                        <td>:</td>
+                        <td>admin@gmail.com</td>
+                    </tr>
+                    <tr>
+                        <td>Gender</td>
+                        <td>:</td>
+                        <td>Male</td>
+                    </tr>
+                    <tr>
+                        <td>Date of Birth</td>
+                        <td>:</td>
+                        <td>01-01-2000</td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <a>
+                                <button class="profile-info-sec-btn">Edit Profile Info</button>
+                            </a>
+                        </td>
+                        <td>
+                            <a>
+                                <button class="profile-info-sec-btn">Change Pass.</button>
+                            </a>
+                        </td>
+
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+
+
+
+        <div id="edit-profile-info-sec">
+            <div id="edit-profile-info-sec2">
+                <form>
+                    <table class="profile-info-table">
+                        <tr>
+                            <th colspan="2">
+                                Edit Profile Info
+                            </th>
+                        </tr>
+                        <tr>
+                            <td class="td1">First Name:</td>
+                            <td>
+                                <input type="text" id="a-ep-fname" class="edit-profile-info-textbox">
+                                <p id="a-ep-fname-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="td1">Last Name:</td>
+                            <td>
+                                <input type="text" id="a-ep-lname" class="edit-profile-info-textbox">
+                                <p id="a-ep-lname-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="td1">Email:</td>
+                            <td>
+                                <input type="text" id="a-ep-email" class="edit-profile-info-textbox">
+                                <p id="a-ep-email-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="td1">Phone No:</td>
+                            <td>
+                                <input type="text" id="a-ep-phone" class="edit-profile-info-textbox">
+                                <p id="a-ep-phone-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="td1">Gender:</td>
+                            <td>
+                                <select id="a-ep-gender" class="edit-profile-info-textbox">
+                                    <option value="" selected disabled>Select Gender</option>
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                </select>
+                                <p id="a-ep-gender-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="td1">Date of Birth:</td>
+                            <td>
+                                <input type="date" id="a-ep-dob" class="edit-profile-info-textbox">
+                                <p id="a-ep-dob-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="submit" id="a-ep-s-btn" value="Save Changes" class="edit-profile-info-btn">
+                            </td>
+                        </tr>
+                    </table>
+                </form>
+
+            </div>
+        </div>
+
+
+
+
+        <div id="change-password-sec">
+            <div id="change-password-sec2">
+                <form>
+                    <table class="profile-info-table">
+                        <tr>
+                            <th colspan="2">
+                                Change Password
+                            </th>
+                        </tr>
+                        <tr>
+                            <td class="td1">Current Password:</td>
+                            <td>
+                                <input type="password" id="a-ep-pass" class="change-password-textbox" minlength="8">
+                                <p id="a-ep-pass-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="submit" id="a-ep-verifyPass-btn" value="Verify" class="change-password-btn">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="tb1">New Password:</td>
+                            <td>
+                                <input type="password" id="a-ep-new-pass" class="change-password-textbox">
+                                <p id="a-ep-new-pass-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="tb1">Confirm Password:</td>
+                            <td>
+                                <input type="password" id="a-ep-confirm-pass" class="change-password-textbox">
+                                <p id="a-ep-confirm-pass-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="submit" id="create-new-pass-btn" value="Update Password" class="change-password-btn">
+                            </td>
+                        </tr>
+
+                    </table>
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!------------------------Footer Section------------------------>
+
+    <div class="footer">
+        <img src="../image/tripnexlaogo2.png" alt="TripNexa Logo" width="140px"><br><br>
+
+        Your Journey, Our Responsibility.
+
+        <div class="footer-contents">
+            <div class="footer-contact-info">
+                <div>
+                    <p class="text-bold">Customer Support:</p>
+                    <p>Email: tripnextasupport@gmail.com</p>
+                    <p>Mobile No: 1888</p>
+                </div>
+            </div>
+            <div class="footer-socials">
+                <div>
+                    <p class="text-bold">Social Media:</p>
+                    <p><a href="#">Facebook Page</a></p>
+                    <p><a href="#">Facebook Group</a></p>
+                    <p><a href="#">Instragram</a></p>
+                </div>
+
+            </div>
+        </div>
+        © 2026 TripNexa. All Rights Reserved.
+    </div>
+
+    <script src="admin-edit-profileinfo.js"></script>
+</body>
+
+</html>
