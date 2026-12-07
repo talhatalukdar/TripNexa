@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - User Info</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="admin.html">
+            <img src="../image/tripnexalogo.png" alt="TripNexa Logo" id="logo">
+        </a>
+
+        <div class="slider">
+            <div class="slider-items">
+                <a href="admin.html">Home</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="admin_income.html">Income</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="#">Users</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="admin-busoperator.html">Bus Operator</a>
+            </div>
+
+            <div class="slider-item-dropdown">
+                More
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="admin-bus-details.html">Bus Details</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="admin-bookings-details.html">Booking Details</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="admin-add-admin.html">Add Admin</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="admin-about.html">About</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-item-dropdown">
+                Profile
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="admin-editprofile.html">Edit Profile</a>
+                    </div>
+                    <div class="sdi-option-logout">
+                        <a href="../index.html">Logout</a>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+
+    <!-----------Body------------->
+
+
+    <div class="body-contents">
+        <div class="title-section">
+            <div class="page-name">Users Info Page</div>
+        </div>
+
+
+
+        <!----------- Box DATA ----------->
+
+        <div class="data-box-section">
+            <div class="data-box">
+                <div class="data-box-title">New Users (Nov)</div>
+                <div class="data-box-data text-color-green">1,582
+                </div>
+            </div>
+
+            <div class="data-box">
+                <div class="data-box-title">New Users (2026)</div>
+                <div class="data-box-data">47,567
+                </div>
+            </div>
+
+            <div class="data-box">
+                <div class="data-box-title">Total Users</div>
+                <div class="data-box-data">154,825
+                </div>
+            </div>
+
+            <div class="data-box">
+                <div class="data-box-title">Passengers</div>
+                <div class="data-box-data text-color-blue">154,821
+                </div>
+            </div>
+
+            <div class="data-box">
+                <div class="data-box-title">Admin</div>
+                <div class="data-box-data text-color-red">4
+                </div>
+            </div>
+
+        </div>
+
+
+        <!---------------------Split Section--------------------->
+
+        <div class="split-section">
+
+
+            <!------------------Left: Data Table---------------->
+
+            <div class="split-section-left">
+
+                <div class="data-table-section">
+                    <div class="data-table-section2">
+                        <div class="data-table-section3">
+                            <div class="data-table-title">
+                                User Info (Passengers)
+                            </div>
+                            <div class="data-table-others">
+                                <div class="search-bar-sec">
+                                    <input type="text" placeholder="search here.." class="search-bar">
+                                    <input type="button" value="Search" class="search-bar-btn">
+                                </div>
+                                <div>
+                                    <select id="userpage-td-selector">
+                                        <option>Passengers</option>
+                                        <option>Admins</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="table-container">
+                            <table class="table">
+                                <tr class="table-headers">
+                                    <td>User ID</td>
+                                    <td>User Name</td>
+                                    <td>Email</td>
+                                    <td>Mobile No.</td>
+                                    <td>Password</td>
+                                    <td>Gender</td>
+                                    <td>Date of Birth</td>
+                                </tr>
+
+
+                                <tr>
+                                    <td>U00000001</td>
+                                    <td>Rahim Ahmed</td>
+                                    <td>rahim.ahmed@example.com</td>
+                                    <td>01712345678</td>
+                                    <td>********</td>
+                                    <td>Male</td>
+                                    <td>1998-04-12</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000002</td>
+                                    <td>Sumaiya Akter</td>
+                                    <td>sumaiya.akter@example.com</td>
+                                    <td>01823456789</td>
+                                    <td>************</td>
+                                    <td>Female</td>
+                                    <td>2001-08-25</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000003</td>
+                                    <td>Tanvir Hasan</td>
+                                    <td>tanvir.hasan@example.com</td>
+                                    <td>01934567890</td>
+                                    <td>*********</td>
+                                    <td>Male</td>
+                                    <td>1995-02-17</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000004</td>
+                                    <td>Nusrat Jahan</td>
+                                    <td>nusrat.jahan@example.com</td>
+                                    <td>01645678901</td>
+                                    <td>***********</td>
+                                    <td>Female</td>
+                                    <td>2000-11-09</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000005</td>
+                                    <td>Mahmudul Hasan</td>
+                                    <td>mahmudul.hasan@example.com</td>
+                                    <td>01756789012</td>
+                                    <td>********</td>
+                                    <td>Male</td>
+                                    <td>1997-06-30</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000006</td>
+                                    <td>Farzana Rahman</td>
+                                    <td>farzana.rahman@example.com</td>
+                                    <td>01867890123</td>
+                                    <td>**********</td>
+                                    <td>Female</td>
+                                    <td>1999-03-14</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000007</td>
+                                    <td>Arif Hossain</td>
+                                    <td>arif.hossain@example.com</td>
+                                    <td>01978901234</td>
+                                    <td>********</td>
+                                    <td>Male</td>
+                                    <td>2002-01-20</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000008</td>
+                                    <td>Jannatul Ferdous</td>
+                                    <td>jannatul.ferdous@example.com</td>
+                                    <td>01689012345</td>
+                                    <td>*************</td>
+                                    <td>Female</td>
+                                    <td>1996-09-05</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000009</td>
+                                    <td>Shakib Al Hasan</td>
+                                    <td>shakib.hasan@example.com</td>
+                                    <td>01790123456</td>
+                                    <td>**********</td>
+                                    <td>Male</td>
+                                    <td>1994-12-18</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000010</td>
+                                    <td>Samia Islam</td>
+                                    <td>samia.islam@example.com</td>
+                                    <td>01801234567</td>
+                                    <td>********</td>
+                                    <td>Female</td>
+                                    <td>2003-05-22</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000011</td>
+                                    <td>Fahim Chowdhury</td>
+                                    <td>fahim.chowdhury@example.com</td>
+                                    <td>01912345678</td>
+                                    <td>***********</td>
+                                    <td>Male</td>
+                                    <td>1998-07-11</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000012</td>
+                                    <td>Mehjabin Sultana</td>
+                                    <td>mehjabin.sultana@example.com</td>
+                                    <td>01623456789</td>
+                                    <td>**********</td>
+                                    <td>Female</td>
+                                    <td>2001-02-28</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000013</td>
+                                    <td>Rashed Karim</td>
+                                    <td>rashed.karim@example.com</td>
+                                    <td>01734567890</td>
+                                    <td>********</td>
+                                    <td>Male</td>
+                                    <td>1993-10-16</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000014</td>
+                                    <td>Tasnia Ahmed</td>
+                                    <td>tasnia.ahmed@example.com</td>
+                                    <td>01845678901</td>
+                                    <td>*************</td>
+                                    <td>Female</td>
+                                    <td>2004-06-08</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000015</td>
+                                    <td>Imran Hossain</td>
+                                    <td>imran.hossain@example.com</td>
+                                    <td>01956789012</td>
+                                    <td>*********</td>
+                                    <td>Male</td>
+                                    <td>1996-04-03</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000016</td>
+                                    <td>Afia Rahman</td>
+                                    <td>afia.rahman@example.com</td>
+                                    <td>01667890123</td>
+                                    <td>************</td>
+                                    <td>Female</td>
+                                    <td>2000-12-19</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000017</td>
+                                    <td>Sakib Mahmud</td>
+                                    <td>sakib.mahmud@example.com</td>
+                                    <td>01778901234</td>
+                                    <td>********</td>
+                                    <td>Male</td>
+                                    <td>1999-08-07</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000018</td>
+                                    <td>Rafia Islam</td>
+                                    <td>rafia.islam@example.com</td>
+                                    <td>01889012345</td>
+                                    <td>***********</td>
+                                    <td>Female</td>
+                                    <td>2002-03-26</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000019</td>
+                                    <td>Nasir Uddin</td>
+                                    <td>nasir.uddin@example.com</td>
+                                    <td>01990123456</td>
+                                    <td>**********</td>
+                                    <td>Male</td>
+                                    <td>1992-11-14</td>
+                                </tr>
+                                <tr>
+                                    <td>U00000020</td>
+                                    <td>Lamisa Haque</td>
+                                    <td>lamisa.haque@example.com</td>
+                                    <td>01601234567</td>
+                                    <td>*************</td>
+                                    <td>Female</td>
+                                    <td>2005-09-10</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+
+
+
+            <!------------------Right: User Info Modifier---------------->
+
+            <div class="split-section-right">
+
+                <form>
+                    <table class="table modify-user-info-table">
+                        <tr>
+                            <th id="modify-users-info-title" colspan="3">
+                                Modify User Info
+                            </th>
+                        </tr>
+                        <tr>
+                            <td colspan="3">
+                                <input type="text" id="a-ui-id" placeholder="User ID" class="admin-textbox" readonly>
+                                <p></p>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td colspan="3">
+                                <input type="text" id="a-ui-fname" placeholder="First Name" class="admin-textbox">
+                                <p id="a-ui-fname-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td colspan="3">
+                                <input type="text" id="a-ui-lname" placeholder="Last Name" class="admin-textbox">
+                                <p id="a-ui-lname-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td colspan="3">
+                                <input type="email" id="a-ui-email" placeholder="Email" class="admin-textbox">
+                                <p id="a-ui-email-error" class="errorMsg"></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="submit" id="a-ui-submitBtn" value="Modify" class="modify-user-info-table-btn">
+                            </td>
+                            <td>
+                                <input type="button" id="a-ui-deleteBtn" value="Delete" class="modify-user-info-table-btn delete-btn">
+                            </td>
+                            <td>
+                                <input type="button" id="a-ui-cancleBtn" value="Cancle" class="modify-user-info-table-btn">
+                            </td>
+                        </tr>
+
+
+
+                    </table>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+    <!------------------------Footer Section------------------------>
+
+    <div class="footer">
+        <img src="../image/tripnexlaogo2.png" alt="TripNexa Logo" width="140px"><br><br>
+
+        Your Journey, Our Responsibility.
+
+        <div class="footer-contents">
+            <div class="footer-contact-info">
+                <div>
+                    <p class="text-bold">Customer Support:</p>
+                    <p>Email: tripnextasupport@gmail.com</p>
+                    <p>Mobile No: 1888</p>
+                </div>
+            </div>
+            <div class="footer-socials">
+                <div>
+                    <p class="text-bold">Social Media:</p>
+                    <p><a href="#">Facebook Page</a></p>
+                    <p><a href="#">Facebook Group</a></p>
+                    <p><a href="#">Instragram</a></p>
+                </div>
+
+            </div>
+        </div>
+        © 2026 TripNexa. All Rights Reserved.
+    </div>
+
+    <script src="admin-user-info.js"></script>
+
+
+</body>
+
+</html>
