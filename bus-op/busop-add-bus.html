@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Bus - TripNexa</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="busop.html">
+            <img src="../image/tripnexalogo.png" alt="TripNexa Logo" id="logo">
+        </a>
+
+        <div class="slider">
+            <div class="slider-items">
+                <a href="busop.html">Dashboard</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-buses.html">My Buses</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-schedules.html">Schedules</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-bookings.html">Bookings</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-reports.html">Reports</a>
+            </div>
+
+            <div class="slider-item-dropdown">
+                More
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="busop-seat-management.html">Seat Management</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="busop-passenger-list.html">Passenger List</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-item-dropdown">
+                Profile
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="busop-profile.html">Edit Profile</a>
+                    </div>
+                    <div class="sdi-option-logout">
+                        <a href="../index.html">Logout</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-----------Body------------->
+
+    <div class="body-contents">
+
+        <div class="title-section">
+            <div class="page-name">Add New Bus</div>
+            <div class="text">Add a new bus under your company.</div>
+        </div>
+
+        <div class="bo_form_section">
+            <div class="bo_form_box">
+                <div class="bo_form_title">Bus Information</div>
+
+                <form id="bo_add_bus_form" class="bo_form" action="#" method="post" novalidate>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_add_bus_name">Bus Name:</label>
+                        <input type="text" id="bo_add_bus_name" name="busName" class="bo_input" placeholder="e.g. Hanif Enterprise Bus 06">
+                        <p id="bo_add_bus_name_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_add_bus_regno">Registration Number:</label>
+                        <input type="text" id="bo_add_bus_regno" name="registrationNumber" class="bo_input" placeholder="e.g. DHAKA-BA-1106">
+                        <p id="bo_add_bus_regno_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_add_bus_model">Bus Model:</label>
+                        <input type="text" id="bo_add_bus_model" name="busModel" class="bo_input" placeholder="e.g. Hino RM2">
+                        <p id="bo_add_bus_model_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_add_bus_type">Bus Type:</label>
+                        <select id="bo_add_bus_type" name="busType" class="bo_input">
+                            <option value="">Select bus type</option>
+                            <option value="AC">AC</option>
+                            <option value="Non-AC">Non-AC</option>
+                        </select>
+                        <p id="bo_add_bus_type_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_add_bus_seats">Total Seats:</label>
+                        <input type="text" id="bo_add_bus_seats" name="totalSeats" class="bo_input" placeholder="e.g. 40">
+                        <p id="bo_add_bus_seats_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_add_bus_status">Status:</label>
+                        <select id="bo_add_bus_status" name="busStatus" class="bo_input">
+                            <option value="">Select status</option>
+                            <option value="Active">Active</option>
+                            <option value="Inactive">Inactive</option>
+                        </select>
+                        <p id="bo_add_bus_status_error" class="bo_error"></p>
+                    </div>
+
+                    <p class="bo_form_message"></p>
+
+                    <div class="bo_btn_row">
+                        <button type="submit" class="bo_btn">Add Bus</button>
+                        <a href="busop-buses.html" class="bo_btn_gray">Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!------------------------Footer Section------------------------>
+
+    <div class="footer">
+        <img src="../image/tripnexlaogo2.png" alt="TripNexa Logo" width="140px"><br><br>
+
+        Your Journey, Our Responsibility.
+
+        <div class="footer-contents">
+            <div class="footer-contact-info">
+                <div>
+                    <p class="text-bold">Customer Support:</p>
+                    <p>Email: tripnextasupport@gmail.com</p>
+                    <p>Mobile No: 1888</p>
+                </div>
+            </div>
+            <div class="footer-socials">
+                <div>
+                    <p class="text-bold">Social Media:</p>
+                    <p><a href="#">Facebook Page</a></p>
+                    <p><a href="#">Facebook Group</a></p>
+                    <p><a href="#">Instragram</a></p>
+                </div>
+
+            </div>
+        </div>
+        © 2026 TripNexa. All Rights Reserved.
+    </div>
+
+    <script src="busop.js"></script>
+
+</body>
+
+</html>

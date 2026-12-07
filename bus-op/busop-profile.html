@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operator Profile - TripNexa</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="busop.html">
+            <img src="../image/tripnexalogo.png" alt="TripNexa Logo" id="logo">
+        </a>
+
+        <div class="slider">
+            <div class="slider-items">
+                <a href="busop.html">Dashboard</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-buses.html">My Buses</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-schedules.html">Schedules</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-bookings.html">Bookings</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-reports.html">Reports</a>
+            </div>
+
+            <div class="slider-item-dropdown">
+                More
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="busop-seat-management.html">Seat Management</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="busop-passenger-list.html">Passenger List</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-item-dropdown">
+                Profile
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="busop-profile.html">Edit Profile</a>
+                    </div>
+                    <div class="sdi-option-logout">
+                        <a href="../index.html">Logout</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-----------Body------------->
+
+    <div class="body-contents">
+
+        <div class="title-section">
+            <div class="page-name">Operator Profile</div>
+            <div class="text">View and update your company information.</div>
+        </div>
+
+        <div class="bo_form_section">
+            <div class="bo_form_box">
+                <div class="bo_form_title">Edit Profile</div>
+
+                <form id="bo_profile_form" class="bo_form" action="#" method="post" novalidate>
+                    <div class="bo_form_subtitle">Account Information</div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_profile_name">Authorized Person's Name:</label>
+                        <input type="text" id="bo_profile_name" name="authorizedName" class="bo_input" value="Talha Ahmed">
+                        <p id="bo_profile_name_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_profile_email">Email Address:</label>
+                        <input type="email" id="bo_profile_email" name="email" class="bo_input" value="busop@gmail.com">
+                        <p id="bo_profile_email_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_profile_phone">Phone Number:</label>
+                        <input type="text" id="bo_profile_phone" name="phone" class="bo_input" value="01712345678">
+                        <p id="bo_profile_phone_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_subtitle">Company Information</div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_profile_cname">Company Name:</label>
+                        <input type="text" id="bo_profile_cname" class="bo_input" value="Hanif Enterprise" readonly>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_profile_regno">Company Registration No:</label>
+                        <input type="text" id="bo_profile_regno" class="bo_input" value="REG-2026-001" readonly>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_profile_address">Company Address:</label>
+                        <input type="text" id="bo_profile_address" name="companyAddress" class="bo_input" value="Dhaka, Bangladesh">
+                        <p id="bo_profile_address_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_profile_status">Account Status:</label>
+                        <input type="text" id="bo_profile_status" class="bo_input" value="Approved" readonly>
+                    </div>
+                    <div class="bo_form_group">
+                        <div class="bo_label">Registration Papers:</div>
+                        <div class="bo_link_text"><a href="company-registration.pdf" target="_blank">View Registration Paper (PDF)</a></div>
+                    </div>
+
+                    <p class="bo_form_message"></p>
+
+                    <div class="bo_btn_row">
+                        <button type="submit" class="bo_btn">Update Profile</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!------------------------Footer Section------------------------>
+
+    <div class="footer">
+        <img src="../image/tripnexlaogo2.png" alt="TripNexa Logo" width="140px"><br><br>
+
+        Your Journey, Our Responsibility.
+
+        <div class="footer-contents">
+            <div class="footer-contact-info">
+                <div>
+                    <p class="text-bold">Customer Support:</p>
+                    <p>Email: tripnextasupport@gmail.com</p>
+                    <p>Mobile No: 1888</p>
+                </div>
+            </div>
+            <div class="footer-socials">
+                <div>
+                    <p class="text-bold">Social Media:</p>
+                    <p><a href="#">Facebook Page</a></p>
+                    <p><a href="#">Facebook Group</a></p>
+                    <p><a href="#">Instragram</a></p>
+                </div>
+
+            </div>
+        </div>
+        © 2026 TripNexa. All Rights Reserved.
+    </div>
+
+    <script src="busop.js"></script>
+
+</body>
+
+</html>

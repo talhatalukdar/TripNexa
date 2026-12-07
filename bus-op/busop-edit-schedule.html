@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Schedule - TripNexa</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="busop.html">
+            <img src="../image/tripnexalogo.png" alt="TripNexa Logo" id="logo">
+        </a>
+
+        <div class="slider">
+            <div class="slider-items">
+                <a href="busop.html">Dashboard</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-buses.html">My Buses</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-schedules.html">Schedules</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-bookings.html">Bookings</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-reports.html">Reports</a>
+            </div>
+
+            <div class="slider-item-dropdown">
+                More
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="busop-seat-management.html">Seat Management</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="busop-passenger-list.html">Passenger List</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-item-dropdown">
+                Profile
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="busop-profile.html">Edit Profile</a>
+                    </div>
+                    <div class="sdi-option-logout">
+                        <a href="../index.html">Logout</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-----------Body------------->
+
+    <div class="body-contents">
+
+        <div class="title-section">
+            <div class="page-name">Edit Schedule</div>
+            <div class="text">Update your bus route, journey time and ticket fare.</div>
+        </div>
+
+        <div class="bo_form_section">
+            <div class="bo_form_box">
+                <div class="bo_form_title">Schedule Information</div>
+
+                <form id="bo_edit_sch_form" class="bo_form" action="#" method="post" novalidate>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_edit_sch_id">Trip ID:</label>
+                        <input type="text" id="bo_edit_sch_id" class="bo_input" value="TRP101" readonly>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_edit_sch_bus">Select Bus:</label>
+                        <select id="bo_edit_sch_bus" name="busName" class="bo_input">
+                            <option value="">Select a bus</option>
+                            <option value="Hanif Enterprise Bus 01" selected>Hanif Enterprise Bus 01</option>
+                            <option value="Hanif Enterprise Bus 02">Hanif Enterprise Bus 02</option>
+                            <option value="Hanif Enterprise Bus 03">Hanif Enterprise Bus 03</option>
+                            <option value="Hanif Enterprise Bus 04">Hanif Enterprise Bus 04</option>
+                            <option value="Hanif Enterprise Bus 05">Hanif Enterprise Bus 05</option>
+                        </select>
+                        <p id="bo_edit_sch_bus_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_edit_sch_from">Departure Point:</label>
+                        <input type="text" id="bo_edit_sch_from" name="departurePoint" class="bo_input" value="Dhaka">
+                        <p id="bo_edit_sch_from_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_edit_sch_to">Destination:</label>
+                        <input type="text" id="bo_edit_sch_to" name="destination" class="bo_input" value="Chittagong">
+                        <p id="bo_edit_sch_to_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_edit_sch_jdate">Journey Date:</label>
+                        <input type="date" id="bo_edit_sch_jdate" name="journeyDate" class="bo_input" value="2026-11-25">
+                        <p id="bo_edit_sch_jdate_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_edit_sch_dtime">Departure Time:</label>
+                        <input type="time" id="bo_edit_sch_dtime" name="departureTime" class="bo_input" value="08:00">
+                        <p id="bo_edit_sch_dtime_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_edit_sch_adate">Arrival Date:</label>
+                        <input type="date" id="bo_edit_sch_adate" name="arrivalDate" class="bo_input" value="2026-11-25">
+                        <p id="bo_edit_sch_adate_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_edit_sch_atime">Arrival Time:</label>
+                        <input type="time" id="bo_edit_sch_atime" name="arrivalTime" class="bo_input" value="14:00">
+                        <p id="bo_edit_sch_atime_error" class="bo_error"></p>
+                    </div>
+                    <div class="bo_form_group">
+                        <label class="bo_label" for="bo_edit_sch_fare">Ticket Fare:</label>
+                        <input type="text" id="bo_edit_sch_fare" name="ticketFare" class="bo_input" value="800">
+                        <p id="bo_edit_sch_fare_error" class="bo_error"></p>
+                    </div>
+
+                    <p class="bo_form_message"></p>
+
+                    <div class="bo_btn_row">
+                        <button type="submit" class="bo_btn">Update Schedule</button>
+                        <a href="busop-schedules.html" class="bo_btn_gray">Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!------------------------Footer Section------------------------>
+
+    <div class="footer">
+        <img src="../image/tripnexlaogo2.png" alt="TripNexa Logo" width="140px"><br><br>
+
+        Your Journey, Our Responsibility.
+
+        <div class="footer-contents">
+            <div class="footer-contact-info">
+                <div>
+                    <p class="text-bold">Customer Support:</p>
+                    <p>Email: tripnextasupport@gmail.com</p>
+                    <p>Mobile No: 1888</p>
+                </div>
+            </div>
+            <div class="footer-socials">
+                <div>
+                    <p class="text-bold">Social Media:</p>
+                    <p><a href="#">Facebook Page</a></p>
+                    <p><a href="#">Facebook Group</a></p>
+                    <p><a href="#">Instragram</a></p>
+                </div>
+
+            </div>
+        </div>
+        © 2026 TripNexa. All Rights Reserved.
+    </div>
+
+    <script src="busop.js"></script>
+
+</body>
+
+</html>

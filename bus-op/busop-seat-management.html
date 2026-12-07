@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seat Management - TripNexa</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="busop.html">
+            <img src="../image/tripnexalogo.png" alt="TripNexa Logo" id="logo">
+        </a>
+
+        <div class="slider">
+            <div class="slider-items">
+                <a href="busop.html">Dashboard</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-buses.html">My Buses</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-schedules.html">Schedules</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-bookings.html">Bookings</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-reports.html">Reports</a>
+            </div>
+
+            <div class="slider-item-dropdown">
+                More
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="busop-seat-management.html">Seat Management</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="busop-passenger-list.html">Passenger List</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-item-dropdown">
+                Profile
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="busop-profile.html">Edit Profile</a>
+                    </div>
+                    <div class="sdi-option-logout">
+                        <a href="../index.html">Logout</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-----------Body------------->
+
+    <div class="body-contents">
+
+        <div class="title-section">
+            <div class="page-name">Seat Management</div>
+            <div class="text">Manage seat availability for your scheduled trips.</div>
+        </div>
+
+        <div class="bo_select_row">
+            <label class="text-bold">Select Trip:</label>
+            <select class="bo_filter_input">
+                <option>TRP101 - Dhaka to Chittagong (25 Nov 2026)</option>
+                <option>TRP102 - Dhaka to Sylhet (26 Nov 2026)</option>
+                <option>TRP103 - Dhaka to Rajshahi (27 Nov 2026)</option>
+                <option>TRP104 - Dhaka to Khulna (28 Nov 2026)</option>
+                <option>TRP105 - Dhaka to Rangpur (29 Nov 2026)</option>
+                <option>TRP106 - Dhaka to Chittagong (30 Nov 2026)</option>
+            </select>
+        </div>
+
+        <div class="data-box-section bo_wrap">
+            <div class="data-box">
+                <div class="data-box-title">Total Seats</div>
+                <div class="data-box-data"><span>40</span></div>
+            </div>
+            <div class="data-box">
+                <div class="data-box-title">Booked Seats</div>
+                <div class="data-box-data"><span>32</span></div>
+            </div>
+            <div class="data-box">
+                <div class="data-box-title">Available Seats</div>
+                <div class="data-box-data"><span>8</span></div>
+            </div>
+        </div>
+
+        <div class="data-table-title">Hanif Enterprise Bus 01</div>
+        <div class="title-section"><div class="text">Trip ID: TRP101 | Route: Dhaka - Chittagong</div></div>
+
+        <div class="bo_seat_legend">
+            <span><span class="bo_seat_example bo_seat_booked"></span> Booked</span>
+            <span><span class="bo_seat_example bo_seat_available"></span> Available</span>
+            <span><span class="bo_seat_example bo_seat_blocked"></span> Blocked</span>
+        </div>
+
+        <div class="bo_seat_map">
+            <div class="bo_seat_row">
+                <div class="bo_seat bo_seat_booked">A1</div>
+                <div class="bo_seat bo_seat_booked">A2</div>
+                <div class="bo_seat bo_seat_booked">A3</div>
+                <div class="bo_seat bo_seat_booked">A4</div>
+            </div>
+            <div class="bo_seat_row">
+                <div class="bo_seat bo_seat_booked">B1</div>
+                <div class="bo_seat bo_seat_booked">B2</div>
+                <div class="bo_seat bo_seat_booked">B3</div>
+                <div class="bo_seat bo_seat_booked">B4</div>
+            </div>
+            <div class="bo_seat_row">
+                <div class="bo_seat bo_seat_booked">C1</div>
+                <div class="bo_seat bo_seat_booked">C2</div>
+                <div class="bo_seat bo_seat_booked">C3</div>
+                <div class="bo_seat bo_seat_booked">C4</div>
+            </div>
+            <div class="bo_seat_row">
+                <div class="bo_seat bo_seat_booked">D1</div>
+                <div class="bo_seat bo_seat_booked">D2</div>
+                <div class="bo_seat bo_seat_booked">D3</div>
+                <div class="bo_seat bo_seat_booked">D4</div>
+            </div>
+            <div class="bo_seat_row">
+                <div class="bo_seat bo_seat_booked">E1</div>
+                <div class="bo_seat bo_seat_booked">E2</div>
+                <div class="bo_seat bo_seat_booked">E3</div>
+                <div class="bo_seat bo_seat_booked">E4</div>
+            </div>
+            <div class="bo_seat_row">
+                <div class="bo_seat bo_seat_booked">F1</div>
+                <div class="bo_seat bo_seat_booked">F2</div>
+                <div class="bo_seat bo_seat_booked">F3</div>
+                <div class="bo_seat bo_seat_booked">F4</div>
+            </div>
+            <div class="bo_seat_row">
+                <div class="bo_seat bo_seat_booked">G1</div>
+                <div class="bo_seat bo_seat_booked">G2</div>
+                <div class="bo_seat bo_seat_booked">G3</div>
+                <div class="bo_seat bo_seat_booked">G4</div>
+            </div>
+            <div class="bo_seat_row">
+                <div class="bo_seat bo_seat_booked">H1</div>
+                <div class="bo_seat bo_seat_booked">H2</div>
+                <div class="bo_seat bo_seat_booked">H3</div>
+                <div class="bo_seat bo_seat_booked">H4</div>
+            </div>
+            <div class="bo_seat_row">
+                <div class="bo_seat bo_seat_available">I1</div>
+                <div class="bo_seat bo_seat_available">I2</div>
+                <div class="bo_seat bo_seat_available">I3</div>
+                <div class="bo_seat bo_seat_available">I4</div>
+            </div>
+            <div class="bo_seat_row">
+                <div class="bo_seat bo_seat_available">J1</div>
+                <div class="bo_seat bo_seat_available">J2</div>
+                <div class="bo_seat bo_seat_available">J3</div>
+                <div class="bo_seat bo_seat_available">J4</div>
+            </div>
+        </div>
+
+        <div class="bo_select_row">
+            <label class="text-bold">Seat No.:</label>
+            <input type="text" class="bo_filter_input" placeholder="e.g. I1">
+            <select class="bo_filter_input">
+                <option>Block seat</option>
+                <option>Unblock seat</option>
+            </select>
+            <button type="button" class="bo_btn">Update Seat</button>
+        </div>
+
+        <a href="busop-schedules.html" class="bo_btn_gray">Back to Schedules</a>
+    </div>
+
+    <!------------------------Footer Section------------------------>
+
+    <div class="footer">
+        <img src="../image/tripnexlaogo2.png" alt="TripNexa Logo" width="140px"><br><br>
+
+        Your Journey, Our Responsibility.
+
+        <div class="footer-contents">
+            <div class="footer-contact-info">
+                <div>
+                    <p class="text-bold">Customer Support:</p>
+                    <p>Email: tripnextasupport@gmail.com</p>
+                    <p>Mobile No: 1888</p>
+                </div>
+            </div>
+            <div class="footer-socials">
+                <div>
+                    <p class="text-bold">Social Media:</p>
+                    <p><a href="#">Facebook Page</a></p>
+                    <p><a href="#">Facebook Group</a></p>
+                    <p><a href="#">Instragram</a></p>
+                </div>
+
+            </div>
+        </div>
+        © 2026 TripNexa. All Rights Reserved.
+    </div>
+
+</body>
+
+</html>

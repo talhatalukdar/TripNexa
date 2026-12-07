@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Operator Dashboard - TripNexa</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="busop.html">
+            <img src="../image/tripnexalogo.png" alt="TripNexa Logo" id="logo">
+        </a>
+
+        <div class="slider">
+            <div class="slider-items">
+                <a href="busop.html">Dashboard</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-buses.html">My Buses</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-schedules.html">Schedules</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-bookings.html">Bookings</a>
+            </div>
+
+            <div class="slider-items">
+                <a href="busop-reports.html">Reports</a>
+            </div>
+
+            <div class="slider-item-dropdown">
+                More
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="busop-seat-management.html">Seat Management</a>
+                    </div>
+                    <div class="sdi-option">
+                        <a href="busop-passenger-list.html">Passenger List</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-item-dropdown">
+                Profile
+                <div class="si-dropdown-items">
+                    <div class="sdi-option">
+                        <a href="busop-profile.html">Edit Profile</a>
+                    </div>
+                    <div class="sdi-option-logout">
+                        <a href="../index.html">Logout</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-----------Body------------->
+
+    <div class="body-contents">
+
+        <div class="title-section">
+            <div class="page-name">Welcome, Hanif Enterprise</div>
+            <div class="text">Manage your buses, schedules and passenger bookings.</div>
+        </div>
+
+        <div class="data-box-section bo_wrap">
+            <div class="data-box">
+                <div class="data-box-title">Total Buses</div>
+                <div class="data-box-data"><span>05</span></div>
+            </div>
+            <div class="data-box">
+                <div class="data-box-title">Active Buses</div>
+                <div class="data-box-data"><span>05</span></div>
+            </div>
+            <div class="data-box">
+                <div class="data-box-title">Total Trips</div>
+                <div class="data-box-data"><span>25</span></div>
+            </div>
+            <div class="data-box">
+                <div class="data-box-title">Total Bookings</div>
+                <div class="data-box-data"><span>150</span></div>
+            </div>
+        </div>
+
+        <div class="data-table-title">Manage Your Services</div>
+
+        <div class="data-box-section bo_one_line">
+            <div class="data-box bo_action_box">
+                <div class="data-box-title text-bold">My Buses</div>
+                <div class="bo_box_text">Add, edit and remove your company buses.</div>
+                <a href="busop-buses.html" class="data-box-link">Manage Buses</a>
+            </div>
+            <div class="data-box bo_action_box">
+                <div class="data-box-title text-bold">Schedules</div>
+                <div class="bo_box_text">Manage routes, journey times and fares.</div>
+                <a href="busop-schedules.html" class="data-box-link">Manage Schedules</a>
+            </div>
+            <div class="data-box bo_action_box">
+                <div class="data-box-title text-bold">Seat Management</div>
+                <div class="bo_box_text">Manage seat availability for your trips.</div>
+                <a href="busop-seat-management.html" class="data-box-link">Manage Seats</a>
+            </div>
+            <div class="data-box bo_action_box">
+                <div class="data-box-title text-bold">Passenger List</div>
+                <div class="bo_box_text">View the passenger list of your trips.</div>
+                <a href="busop-passenger-list.html" class="data-box-link">View Passengers</a>
+            </div>
+            <div class="data-box bo_action_box">
+                <div class="data-box-title text-bold">Bookings</div>
+                <div class="bo_box_text">View and manage bookings of your buses.</div>
+                <a href="busop-bookings.html" class="data-box-link">View Bookings</a>
+            </div>
+            <div class="data-box bo_action_box">
+                <div class="data-box-title text-bold">Reports</div>
+                <div class="bo_box_text">Check booking reports and bus income.</div>
+                <a href="busop-reports.html" class="data-box-link">View Reports</a>
+            </div>
+            <div class="data-box bo_action_box">
+                <div class="data-box-title text-bold">Profile</div>
+                <div class="bo_box_text">View and update your company information.</div>
+                <a href="busop-profile.html" class="data-box-link">Manage Profile</a>
+            </div>
+        </div>
+
+        <div class="data-table-section">
+            <div class="data-table-section2">
+                <div class="data-table-section3">
+                    <div class="data-table-title">
+                        Upcoming Trips
+                    </div>
+                    <div class="data-table-others">
+                        <input type="text" class="bo_search_input" placeholder="search trip or bus name">
+                        <input type="date" class="bo_filter_input" title="Journey date">
+                    </div>
+                </div>
+
+                <div class="table-container bo_table_box">
+                    <table class="table bo_table" id="bo_trip_table">
+                        <thead>
+                            <tr class="table-headers">
+                            <td>Trip ID</td>
+                            <td>Bus Name</td>
+                            <td>Departure</td>
+                            <td>Destination</td>
+                            <td>Journey Date</td>
+                            <td>Departure Time</td>
+                            <td>Available Seats</td>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>TRP101</td>
+                                <td>Hanif Enterprise Bus 01</td>
+                                <td>Dhaka</td>
+                                <td>Chittagong</td>
+                                <td>25 Nov 2026</td>
+                                <td>08:00 AM</td>
+                                <td>8</td>
+                            </tr>
+                            <tr>
+                                <td>TRP102</td>
+                                <td>Hanif Enterprise Bus 02</td>
+                                <td>Dhaka</td>
+                                <td>Sylhet</td>
+                                <td>26 Nov 2026</td>
+                                <td>09:00 AM</td>
+                                <td>10</td>
+                            </tr>
+                            <tr>
+                                <td>TRP103</td>
+                                <td>Hanif Enterprise Bus 03</td>
+                                <td>Dhaka</td>
+                                <td>Rajshahi</td>
+                                <td>27 Nov 2026</td>
+                                <td>07:00 AM</td>
+                                <td>18</td>
+                            </tr>
+                            <tr>
+                                <td>TRP104</td>
+                                <td>Hanif Enterprise Bus 04</td>
+                                <td>Dhaka</td>
+                                <td>Khulna</td>
+                                <td>28 Nov 2026</td>
+                                <td>10:00 AM</td>
+                                <td>20</td>
+                            </tr>
+                            <tr>
+                                <td>TRP105</td>
+                                <td>Hanif Enterprise Bus 05</td>
+                                <td>Dhaka</td>
+                                <td>Rangpur</td>
+                                <td>29 Nov 2026</td>
+                                <td>06:00 AM</td>
+                                <td>10</td>
+                            </tr>
+                            <tr>
+                                <td>TRP106</td>
+                                <td>Hanif Enterprise Bus 01</td>
+                                <td>Dhaka</td>
+                                <td>Chittagong</td>
+                                <td>30 Nov 2026</td>
+                                <td>08:00 AM</td>
+                                <td>24</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="data-table-section">
+            <div class="data-table-section2">
+                <div class="data-table-section3">
+                    <div class="data-table-title">
+                        Recent Bookings
+                    </div>
+                    <div class="data-table-others">
+                        <input type="text" class="bo_search_input" placeholder="search booking ID or passenger">
+                        <select class="bo_filter_input">
+                            <option value="">All Booking Status</option>
+                            <option>Confirmed</option>
+                            <option>Pending</option>
+                            <option>Cancelled</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="table-container bo_table_box">
+                    <table class="table bo_table" id="bo_recent_booking_table">
+                        <thead>
+                            <tr class="table-headers">
+                            <td>Booking ID</td>
+                            <td>Passenger Name</td>
+                            <td>Bus Name</td>
+                            <td>Route</td>
+                            <td>Journey Date</td>
+                            <td>Seat No.</td>
+                            <td>Status</td>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>TNX1001</td>
+                                <td>Rahim Ahmed</td>
+                                <td>Hanif Enterprise Bus 01</td>
+                                <td>Dhaka - Chittagong</td>
+                                <td>25 Nov 2026</td>
+                                <td>A1</td>
+                                <td class="text-color-green">Confirmed</td>
+                            </tr>
+                            <tr>
+                                <td>TNX1002</td>
+                                <td>Karim Hasan</td>
+                                <td>Hanif Enterprise Bus 02</td>
+                                <td>Dhaka - Sylhet</td>
+                                <td>26 Nov 2026</td>
+                                <td>B2</td>
+                                <td class="text-color-green">Confirmed</td>
+                            </tr>
+                            <tr>
+                                <td>TNX1003</td>
+                                <td>Nusrat Jahan</td>
+                                <td>Hanif Enterprise Bus 03</td>
+                                <td>Dhaka - Rajshahi</td>
+                                <td>27 Nov 2026</td>
+                                <td>C3</td>
+                                <td class="text-color-blue">Pending</td>
+                            </tr>
+                            <tr>
+                                <td>TNX1004</td>
+                                <td>Fahim Chowdhury</td>
+                                <td>Hanif Enterprise Bus 04</td>
+                                <td>Dhaka - Khulna</td>
+                                <td>28 Nov 2026</td>
+                                <td>D4</td>
+                                <td class="text-color-green">Confirmed</td>
+                            </tr>
+                            <tr>
+                                <td>TNX1005</td>
+                                <td>Sumaiya Akter</td>
+                                <td>Hanif Enterprise Bus 05</td>
+                                <td>Dhaka - Rangpur</td>
+                                <td>29 Nov 2026</td>
+                                <td>A5</td>
+                                <td class="text-color-blue">Pending</td>
+                            </tr>
+                            <tr>
+                                <td>TNX1006</td>
+                                <td>Imran Hossain</td>
+                                <td>Hanif Enterprise Bus 01</td>
+                                <td>Dhaka - Chittagong</td>
+                                <td>30 Nov 2026</td>
+                                <td>B1</td>
+                                <td class="text-color-green">Confirmed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!------------------------Footer Section------------------------>
+
+    <div class="footer">
+        <img src="../image/tripnexlaogo2.png" alt="TripNexa Logo" width="140px"><br><br>
+
+        Your Journey, Our Responsibility.
+
+        <div class="footer-contents">
+            <div class="footer-contact-info">
+                <div>
+                    <p class="text-bold">Customer Support:</p>
+                    <p>Email: tripnextasupport@gmail.com</p>
+                    <p>Mobile No: 1888</p>
+                </div>
+            </div>
+            <div class="footer-socials">
+                <div>
+                    <p class="text-bold">Social Media:</p>
+                    <p><a href="#">Facebook Page</a></p>
+                    <p><a href="#">Facebook Group</a></p>
+                    <p><a href="#">Instragram</a></p>
+                </div>
+
+            </div>
+        </div>
+        © 2026 TripNexa. All Rights Reserved.
+    </div>
+
+</body>
+
+</html>
